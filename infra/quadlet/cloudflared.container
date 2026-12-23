@@ -4,8 +4,8 @@ After=network-online.target openwebui.service litellm.service
 Wants=network-online.target
 
 [Container]
-# Pinned by digest to 2026.10.7; never use a floating tag (see litellm.container).
-Image=docker.io/cloudflare/cloudflared@sha256:4955524aeaa379e154023d5a027c250f7b35041a2e7e950cf13f144bc9b9c5ba
+# Pinned by digest to 2026.12.2; never use a floating tag (see litellm.container).
+Image=docker.io/cloudflare/cloudflared@sha256:1984c699f48667554b8249e4f4953bf3d217ec20a9f6974a3770fb79712087e4
 ContainerName=cloudflared
 # Ingress only: no route to PostgreSQL or inference (spec §9).
 Network=aaru-ingress.network

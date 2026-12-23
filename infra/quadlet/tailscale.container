@@ -12,8 +12,8 @@ Wants=network-online.target
 # Members reach it through node sharing; ACLs in infra/terraform/tailscale.
 # Retire it with: systemctl --user stop tailscale.service && rm the unit.
 #
-# Pinned by digest to v1.104.4; never use a floating tag (see litellm.container).
-Image=docker.io/tailscale/tailscale@sha256:ed6480b33c6eb67c9cbd203ed42b9fb57e361986725b6856def71b7a3d9e276c
+# Pinned by digest to v1.104.7; never use a floating tag (see litellm.container).
+Image=docker.io/tailscale/tailscale@sha256:72c1e19e0aedca96b8533bbb0b4368564410ff20b17e53b804eb6c1f04a31be4
 ContainerName=tailscale
 # Ingress only, like cloudflared: no route to PostgreSQL or inference (spec §9).
 Network=aaru-ingress.network
